@@ -16,9 +16,9 @@ function App() {
     const {ethereum} = window;
     const handleWalletConnect = async () => {
         if (ethereum) {
-            const provider = new ethers.providers.Web3Provider(ethereum)
+            const provider = new ethers.BrowserProvider(ethereum)
             await provider.send("eth_requestAccounts", [])
-            const signer = provider.getSigner()
+            const signer = await provider.getSigner()
             const myAddress = await signer.getAddress()
             setAddress(myAddress);
             let nftContract = new ethers.Contract(contractAddress, abi1155, signer)

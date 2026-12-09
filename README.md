@@ -1,6 +1,6 @@
 # Gated Access
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+This project is built with [Vite](https://vite.dev). It needs Node.js 22.22.2+, 24.15+ or 26+.
 
 ## Get started
 
